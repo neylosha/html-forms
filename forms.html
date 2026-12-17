@@ -1,27 +1,95 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
   <head>
-    <title>Forms</title>
+    <meta charset="UTF-8" />
+    <title>Форма</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <form action="">
-      <label for="username">Username:</label>
-      <input
-        type="text"
-        id="username"
-        name="username"
-        placeholder="Enter your username"
-      /><br /><br />
+    <form>
+      <h1>Форма регистрации</h1>
 
-      <label for="password">Password:</label>
-      <input
-        type="password"
-        id="password"
-        name="password"
-        placeholder="Enter your password"
-      /><br /><br />
+      <label>Имя пользователя:</label>
+      <input type="text" placeholder="Введите имя" />
+      <br /><br />
 
-      <button type="submit">Enter</button>
+      <label>Пароль:</label>
+      <input type="password" placeholder="Введите пароль" />
+      <br /><br />
+
+      <label>Email:</label>
+      <input type="email" placeholder="name@example.com" />
+      <br /><br />
+
+      <label>Номер телефона:</label>
+      <input type="tel" placeholder="+998 00 000-00-00" />
+      <br /><br />
+
+      <label>Пол:</label>
+      <label>
+        <input type="radio" name="gender" value="male" />
+        Мужской
+      </label>
+      <label>
+        <input type="radio" name="gender" value="female" />
+        Женский
+      </label>
+      <label>
+        <input type="radio" name="gender" value="gay" />
+        Гей
+      </label>
+      <label>
+        <input type="radio" name="gender" value="lesbian" />
+        Лесбиянка
+      </label>
+      <br /><br />
+
+      <label>Возраст:</label>
+      <input type="number" min="1" max="120" />
+      <br /><br />
+
+      <label>Дата:</label>
+      <input type="date" />
+      <br /><br />
+
+      <label>Дата и время:</label>
+      <input type="datetime-local" />
+      <br /><br />
+
+      <label>Цвет:</label>
+      <input type="color" />
+      <br /><br />
+
+      <label>Уровень:</label>
+      <input type="range" min="0" max="100" />
+      <br /><br />
+
+      <label>Файл:</label>
+      <input type="file" />
+      <br /><br />
+      <h2>checkbox</h2>
+      <label>
+        <input type="checkbox" />
+        я гей
+      </label>
+      <br /><br />
+
+      <label>
+
+      <label>
+        <input type="checkbox" name="offers" />
+        Я гетеросексуал
+      </label>
+      <br /><br />
+
+      <label>
+        <input type="checkbox" name="updates" />
+        Я лесбиянка
+      </label>
+      <br /><br />
+
+      <button type="submit">Отправить</button>
     </form>
   </body>
 </html>
